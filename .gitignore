@@ -1,6 +1,10 @@
+
 node_modules/
 *.log
 .DS_Store
-package-lock.json
-.vercel
+.vercel/
+.tmp/
+
+# Private credentials
+.env
 config.bat
